@@ -1,0 +1,25 @@
+{
+  "generated_at": 1796871152.2917268,
+  "wallets_scanned": 544,
+  "traders_passed": 16,
+  "likely_mm_bot": 217,
+  "trader_errors": 0,
+  "open_bets": 153,
+  "ws_category_bets": 62,
+  "copyable": 5,
+  "exact": 2,
+  "kalshi_markets_considered": 28431,
+  "http": {
+    "polymarket": {
+      "network": 4569,
+      "cache_hits": 0,
+      "retries": 0
+    },
+    "kalshi": {
+      "network": 142,
+      "cache_hits": 0,
+      "retries": 0
+    }
+  },
+  "history_compared_to": "2026-12-08"
+}
